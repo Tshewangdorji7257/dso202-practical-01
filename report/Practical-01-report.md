@@ -1,4 +1,4 @@
-# DSO202 — Practical 1 Report
+# DSO202: Practical 1 Report
 
 ## Setting Up a Local Kubernetes Cluster with kind and Deploying First Workloads
 
@@ -24,7 +24,7 @@ The practical covers LO1, LO2 and LO3 and the multi-tenancy aspect of LO5. Accor
 
 # 3. Procedure and Observations
 
-## 3.1 Stage 0 — Prerequisites and Verification
+## 3.1 Stage 0: Prerequisites and Verification
 
 Before creating the cluster, Docker, kind and kubectl were verified individually. This step is important because an installation or Docker daemon problem should be identified before troubleshooting Kubernetes itself.
 
@@ -40,7 +40,7 @@ kubectl version --client
 
 ---
 
-## 3.2 Stage 1 — Creating the Three-Node Cluster
+## 3.2 Stage 1: Creating the Three-Node Cluster
 
 A three-node cluster named `dso202` was created using the kind configuration file. The cluster consisted of one control-plane node and two worker nodes.
 
@@ -101,7 +101,7 @@ docker ps
 
 ---
 
-## 3.3 Stage 2 — Inspecting the Cluster and Its Components
+## 3.3 Stage 2: Inspecting the Cluster and Its Components
 
 The cluster was inspected using `kubectl cluster-info`, `kubectl get nodes`, and `kubectl get nodes -o wide`.
 
@@ -146,7 +146,7 @@ kubectl get pods -n kube-system -o wide
 
 ---
 
-## 3.4 Stage 3 — Namespace, ResourceQuota and LimitRange
+## 3.4 Stage 3: Namespace, ResourceQuota and LimitRange
 
 A dedicated namespace named `dso202-practical` was created and selected as the default namespace for the current Kubernetes context.
 
@@ -196,7 +196,7 @@ kubectl describe limitrange dso202-limits
 
 ---
 
-## 3.5 Stage 4 — Pods
+## 3.5 Stage 4: Pods
 
 A Pod was first created imperatively to demonstrate the imperative approach. It was then deleted and recreated using the declarative YAML manifest.
 
@@ -291,7 +291,7 @@ kubectl logs web-pod --tail=5
 
 ---
 
-## 3.6 Stage 5 — Deployments
+## 3.6 Stage 5: Deployments
 
 A Deployment was created using the declarative manifest:
 
@@ -450,7 +450,7 @@ Show the `ImagePullBackOff` Pod and the rollout timeout.
 
 ---
 
-## 3.7 Stage 6 — Services
+## 3.7 Stage 6: Services
 
 Services were used to provide stable access to the application even though individual Pod IP addresses can change.
 
@@ -540,7 +540,7 @@ The `EXTERNAL-IP` remained `<pending>` because the local kind cluster did not ha
 
 ---
 
-## 3.8 Stage 7 — Cleanup and Reproducibility
+## 3.8 Stage 7: Cleanup and Reproducibility
 
 The entire practical was subsequently recreated using:
 
