@@ -20,7 +20,17 @@ The practical covers LO1, LO2 and LO3 and the multi-tenancy aspect of LO5. Accor
 
 **Sources:** The practical explains that the purpose of the practical was to build a three-node Kubernetes cluster and create, examine, break, and fix Kubernetes objects.
 
+## 2. Environment
 
+| **Component** | **Version / Detail** |
+|---|---|
+| Operating system | Windows 11 with Docker Desktop and WSL 2 |
+| Container runtime | Docker Engine; containerd v2.3.1 inside cluster nodes |
+| kind | v0.32.0 |
+| kubectl (client) | v1.36.0 |
+| Cluster Kubernetes version | v1.36.1 (`kindest/node:v1.36.1`), confirmed via `kubectl get nodes -o wide` |
+| Cluster name | `dso202` (context: `kind-dso202`) |
+| Working namespace | `dso202-practical-01` |
 
 # 3. Procedure and Observations
 
@@ -583,7 +593,7 @@ One of the most helpful troubleshooting sessions was the intentionally broken De
 
 Finally, one more thing that should be mentioned was the connection between the Services and the concepts of readiness and EndpointSlices. It is possible for a Pod to stay `Running` yet to be out of Service traffic because of a failed readiness check.
 
-# 8. Refferences
+# 6. Refferences
 Kubernetes. (n.d.). *Kubernetes documentation*. [https://kubernetes.io/docs/](https://kubernetes.io/docs/)
 
 Kubernetes. (n.d.). *Labels and selectors*. [https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/](https://kubernetes.io/docs/concepts/overview/working-with-objects/labels/)
