@@ -4,7 +4,7 @@
 
 **Module:** DSO202: Scaling, Orchestration, Monitoring & Observability  
 **Programme:** BE in Software Engineering  
-**Practical:** 1 of 10  
+**Practical:** 1   
 **Student:** Tshewang Dorji  
 **Date:** 20 August 2026
 
@@ -563,7 +563,7 @@ kubectl apply -f manifests/
 kubectl get all
 ```
 ![alt text](../evidence/image-21.png)
-![alt text](image.png)
+![alt text](../evidence/image.png)
 
 *Recreating the practical from the repository manifests.*
 
