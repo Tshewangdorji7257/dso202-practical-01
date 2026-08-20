@@ -2,7 +2,7 @@
 
 ## Setting Up a Local Kubernetes Cluster with kind and Deploying First Workloads
 
-**Module:** DSO202 — Scaling, Orchestration, Monitoring & Observability  
+**Module:** DSO202: Scaling, Orchestration, Monitoring & Observability  
 **Programme:** BE in Software Engineering  
 **Practical:** 1 of 10  
 **Student:** Tshewang Dorji  
